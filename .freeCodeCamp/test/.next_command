@@ -160,3 +160,7 @@ psql --username=freecodecamp --dbname=postgres
 git remote add origin https://github.com/g-edss/fcc-postgres-universedb.git
 git commit -m "init commit"
 git push -u origin main
+git remote add origin https://github.com/g-edss/fcc-postgres-universedb.git
+git branch -M main
+git push -u origin main
+git add .
